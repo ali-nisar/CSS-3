@@ -1,0 +1,27 @@
+
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+*{
+    font-size: 20px;
+    
+}
+h1{
+    color: darkblue;
+    text-align: center;
+}
+#main-title{
+    font-weight: bold;
+    text-decoration: underline;
+}
+.intro-paragraph{
+    font-family: Lobster, sans-serif;
+    font-style: italic;
+    line-height: 1.5;
+}
+.content-pragraph{
+    font-family:PT Sans Narrow", sans-serif ;
+    text-transform: uppercase;
+}
+p{
+    font-weight: bold;
+}
